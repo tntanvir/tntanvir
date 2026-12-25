@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 195" width="22" height="195" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="vBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00dc82" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00dc82" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00bb7f" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .rp { animation: rFlow 3.4s linear 1.7s infinite; }
+      @keyframes rFlow {
+        0% { transform: translateY(-70px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateY(210px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect width="22" height="195" fill="#09090b"/>
+  <line x1="2" y1="0" x2="2" y2="195" stroke="#262626" stroke-width="1"/>
+  <rect class="rp" x="1" y="0" width="2" height="64" fill="url(#vBeam)"/>
+</svg>

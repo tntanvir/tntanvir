@@ -1,0 +1,502 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1186" width="880" height="1186" role="img" aria-label="Introduction, Tech Stack, Work Experience, Certifications, and GitHub Analytics">
+  <defs>
+    <radialGradient id="introGlow" cx="12%" cy="6%" r="36%">
+      <stop offset="0%" stop-color="#00bb7f" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="avatarHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00dc82" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#00bb7f" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stackGlow" cx="50%" cy="38%" r="38%">
+      <stop offset="0%" stop-color="#00bb7f" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00bb7f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00dc82" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00bb7f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00dc82" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00dc82" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00bb7f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pillSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00dc82" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00dc82" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00dc82" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="avatarClip">
+      <circle cx="105" cy="138" r="47"/>
+    </clipPath>
+    <clipPath id="marqueeClip">
+      <rect x="21" y="432" width="838" height="130"/>
+    </clipPath>
+    <clipPath id="exp1Clip">
+      <rect x="82" y="672" width="752" height="112" rx="8"/>
+    </clipPath>
+    <clipPath id="badgeClip">
+      <rect x="656" y="32" width="176" height="24" rx="12"/>
+    </clipPath>
+    <clipPath id="divClip1">
+      <rect x="0" y="358" width="880" height="4"/>
+    </clipPath>
+    <clipPath id="divClip2">
+      <rect x="0" y="582" width="880" height="4"/>
+    </clipPath>
+    <clipPath id="divClip3">
+      <rect x="0" y="942" width="880" height="4"/>
+    </clipPath>
+    <clipPath id="divClip4">
+      <rect x="0" y="1122" width="880" height="4"/>
+    </clipPath>
+    <clipPath id="divClip5">
+      <rect x="48" y="1178" width="784" height="4"/>
+    </clipPath>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090b" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090b" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="1"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+      .serif-italic { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+
+      .orbit-ring {
+        animation: orbitSpin 18s linear infinite;
+        transform-origin: 105px 138px;
+      }
+      @keyframes orbitSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      .avatar-pulse {
+        animation: avPulse 3.6s ease-in-out infinite;
+        transform-origin: 105px 138px;
+      }
+      @keyframes avPulse {
+        0%, 100% { opacity: 0.72; transform: scale(0.96); }
+        50% { opacity: 1; transform: scale(1.06); }
+      }
+
+      .rail-l { animation: railFlow 7.5s linear infinite; }
+      .rail-r { animation: railFlow 7.5s linear 3.75s infinite; }
+      @keyframes railFlow {
+        0% { transform: translateY(-160px); opacity: 0; }
+        8% { opacity: 1; }
+        92% { opacity: 1; }
+        100% { transform: translateY(1228px); opacity: 0; }
+      }
+
+      .div-sweep-1 { animation: dSweep 5.2s ease-in-out 0s infinite; }
+      .div-sweep-2 { animation: dSweep 5.2s ease-in-out 1.1s infinite; }
+      .div-sweep-3 { animation: dSweep 5.2s ease-in-out 2.2s infinite; }
+      .div-sweep-4 { animation: dSweep 5.2s ease-in-out 3.3s infinite; }
+      .div-sweep-5 { animation: dSweep 4.6s ease-in-out 0.6s infinite; }
+      @keyframes dSweep {
+        0% { transform: translateX(-220px); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+
+      .badge-shim { animation: bShim 3.8s ease-in-out infinite; }
+      @keyframes bShim {
+        0% { transform: translateX(580px); }
+        65%, 100% { transform: translateX(900px); }
+      }
+
+      .card-bar-1 { animation: cBar 3.6s ease-in-out 0s infinite; }
+      .card-bar-2 { animation: cBar 3.6s ease-in-out 0.9s infinite; }
+      .card-bar-3 { animation: cBar 3.6s ease-in-out 1.8s infinite; }
+      .card-bar-4 { animation: cBar 3.6s ease-in-out 2.7s infinite; }
+      @keyframes cBar {
+        0%, 100% { transform: translateX(0px); opacity: 0.45; }
+        50% { transform: translateX(260px); opacity: 1; }
+      }
+
+      .icon-glow-1 { animation: iglow 3.2s ease-in-out 0s infinite; }
+      .icon-glow-2 { animation: iglow 3.2s ease-in-out 0.8s infinite; }
+      .icon-glow-3 { animation: iglow 3.2s ease-in-out 1.6s infinite; }
+      .icon-glow-4 { animation: iglow 3.2s ease-in-out 2.4s infinite; }
+      @keyframes iglow {
+        0%, 100% { stroke-opacity: 0.35; }
+        50% { stroke-opacity: 0.95; }
+      }
+
+      .row-left { animation: scrollLeft 22s linear infinite; }
+      @keyframes scrollLeft {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-1252px); }
+      }
+
+      .row-right { animation: scrollRight 25s linear infinite; }
+      @keyframes scrollRight {
+        0% { transform: translateX(-1406px); }
+        100% { transform: translateX(0px); }
+      }
+
+      .sig-dot { animation: sDot 2s ease-in-out infinite; }
+      @keyframes sDot {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1; }
+      }
+
+      .ping-1 {
+        animation: pingA 2s ease-out infinite;
+        transform-origin: 56px 704px;
+      }
+      .ping-2 {
+        animation: pingA 2s ease-out 0.65s infinite;
+        transform-origin: 56px 704px;
+      }
+      @keyframes pingA {
+        0% { opacity: 0.85; transform: scale(0.9); }
+        100% { opacity: 0; transform: scale(2.8); }
+      }
+
+      .tl-pulse { animation: tlDown 2.8s ease-in-out infinite; }
+      @keyframes tlDown {
+        0% { transform: translateY(704px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateY(826px); opacity: 0; }
+      }
+
+      .exp-beam { animation: eb 3.8s ease-in-out infinite; }
+      @keyframes eb {
+        0% { transform: translateX(-200px); opacity: 0; }
+        25% { opacity: 1; }
+        75% { opacity: 1; }
+        100% { transform: translateX(840px); opacity: 0; }
+      }
+
+      .cert-bar-1 { animation: certSlide 3.8s ease-in-out 0s infinite; }
+      .cert-bar-2 { animation: certSlide 3.8s ease-in-out 1.2s infinite; }
+      .cert-bar-3 { animation: certSlide 3.8s ease-in-out 2.4s infinite; }
+      @keyframes certSlide {
+        0%, 100% { transform: translateX(0px); opacity: 0.4; }
+        50% { transform: translateX(136px); opacity: 1; }
+      }
+
+      .star-glow-1 { animation: sg 2.4s ease-in-out 0s infinite; }
+      .star-glow-2 { animation: sg 2.4s ease-in-out 0.8s infinite; }
+      .star-glow-3 { animation: sg 2.4s ease-in-out 1.6s infinite; }
+      @keyframes sg {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+    </style>
+
+    <!-- Row 1: total width = 1252px -->
+    <g id="row1">
+      <g transform="translate(0,0)"><rect width="92" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Python</text></g>
+      <g transform="translate(104,0)"><rect width="92" height="38" rx="19" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.55" stroke-width="1"/><circle class="sig-dot" cx="17" cy="19" r="3.6" fill="#00dc82"/><text x="29" y="23.5" class="mono" font-size="12" fill="#00dc82">Django</text></g>
+      <g transform="translate(208,0)"><rect width="68" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">DRF</text></g>
+      <g transform="translate(288,0)"><rect width="98" height="38" rx="19" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.55" stroke-width="1"/><circle class="sig-dot" cx="17" cy="19" r="3.6" fill="#00dc82"/><text x="29" y="23.5" class="mono" font-size="12" fill="#00dc82">FastAPI</text></g>
+      <g transform="translate(398,0)"><rect width="122" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">PostgreSQL</text></g>
+      <g transform="translate(532,0)"><rect width="84" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Redis</text></g>
+      <g transform="translate(628,0)"><rect width="92" height="38" rx="19" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.55" stroke-width="1"/><circle class="sig-dot" cx="17" cy="19" r="3.6" fill="#00dc82"/><text x="29" y="23.5" class="mono" font-size="12" fill="#00dc82">Docker</text></g>
+      <g transform="translate(732,0)"><rect width="84" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Nginx</text></g>
+      <g transform="translate(828,0)"><rect width="84" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Linux</text></g>
+      <g transform="translate(924,0)"><rect width="92" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Celery</text></g>
+      <g transform="translate(1028,0)"><rect width="114" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">WebSocket</text></g>
+      <g transform="translate(1154,0)"><rect width="86" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Stripe</text></g>
+    </g>
+
+    <!-- Row 2: total width = 1406px -->
+    <g id="row2">
+      <g transform="translate(0,0)"><rect width="120" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">JavaScript</text></g>
+      <g transform="translate(132,0)"><rect width="120" height="38" rx="19" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.55" stroke-width="1"/><circle class="sig-dot" cx="17" cy="19" r="3.6" fill="#00dc82"/><text x="29" y="23.5" class="mono" font-size="12" fill="#00dc82">TypeScript</text></g>
+      <g transform="translate(264,0)"><rect width="104" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">React.js</text></g>
+      <g transform="translate(380,0)"><rect width="96" height="38" rx="19" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.55" stroke-width="1"/><circle class="sig-dot" cx="17" cy="19" r="3.6" fill="#00dc82"/><text x="29" y="23.5" class="mono" font-size="12" fill="#00dc82">Next.js</text></g>
+      <g transform="translate(488,0)"><rect width="134" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Tailwind CSS</text></g>
+      <g transform="translate(634,0)"><rect width="98" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Node.js</text></g>
+      <g transform="translate(744,0)"><rect width="104" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">MongoDB</text></g>
+      <g transform="translate(860,0)"><rect width="86" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">MySQL</text></g>
+      <g transform="translate(958,0)"><rect width="108" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Mongoose</text></g>
+      <g transform="translate(1078,0)"><rect width="104" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Firebase</text></g>
+      <g transform="translate(1194,0)"><rect width="90" height="38" rx="19" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.55" stroke-width="1"/><circle class="sig-dot" cx="17" cy="19" r="3.6" fill="#00dc82"/><text x="29" y="23.5" class="mono" font-size="12" fill="#00dc82">AWS S3</text></g>
+      <g transform="translate(1296,0)"><rect width="98" height="38" rx="19" fill="#141418" stroke="#2a2a30" stroke-width="1"/><circle cx="17" cy="19" r="3.5" fill="#00bb7f"/><text x="29" y="23.5" class="mono" font-size="12" fill="#fafafa">Postman</text></g>
+    </g>
+  </defs>
+
+  <!-- Full-bleed dark canvas -->
+  <rect width="880" height="1186" fill="#09090b"/>
+  <rect x="20" y="0" width="840" height="360" fill="url(#introGlow)"/>
+  <rect x="20" y="360" width="840" height="224" fill="url(#stackGlow)"/>
+
+  <!-- Continuous architectural vertical rails (x=20 & x=860) -->
+  <g stroke="#262626" stroke-width="1">
+    <line x1="20" y1="0" x2="20" y2="1186"/>
+    <line x1="860" y1="0" x2="860" y2="1186"/>
+    <line x1="0" y1="1" x2="880" y2="1"/>
+    <line x1="0" y1="360" x2="880" y2="360"/>
+    <line x1="0" y1="584" x2="880" y2="584"/>
+    <line x1="0" y1="944" x2="880" y2="944"/>
+    <line x1="0" y1="1124" x2="880" y2="1124"/>
+  </g>
+
+  <!-- Animated vertical rail energy pulses -->
+  <rect class="rail-l" x="19" y="0" width="2" height="150" fill="url(#vBeam)"/>
+  <rect class="rail-r" x="859" y="0" width="2" height="150" fill="url(#vBeam)"/>
+
+  <!-- Animated horizontal section-divider light sweeps -->
+  <g clip-path="url(#divClip1)"><rect class="div-sweep-1" x="0" y="359" width="200" height="2" fill="url(#beam)"/></g>
+  <g clip-path="url(#divClip2)"><rect class="div-sweep-2" x="0" y="583" width="200" height="2" fill="url(#beam)"/></g>
+  <g clip-path="url(#divClip3)"><rect class="div-sweep-3" x="0" y="943" width="200" height="2" fill="url(#beam)"/></g>
+  <g clip-path="url(#divClip4)"><rect class="div-sweep-4" x="0" y="1123" width="200" height="2" fill="url(#beam)"/></g>
+
+  <!-- Junction + crosshairs (±6px arms, zero clipping) -->
+  <g stroke="#525252" stroke-width="1.3">
+    <path d="M14 1 H26 M20 1 V7"/>
+    <path d="M854 1 H866 M860 1 V7"/>
+    <path d="M14 360 H26 M20 354 V366"/>
+    <path d="M854 360 H866 M860 354 V366"/>
+    <path d="M14 584 H26 M20 578 V590"/>
+    <path d="M854 584 H866 M860 578 V590"/>
+    <path d="M14 944 H26 M20 938 V950"/>
+    <path d="M854 944 H866 M860 938 V950"/>
+    <path d="M14 1124 H26 M20 1118 V1130"/>
+    <path d="M854 1124 H866 M860 1118 V1130"/>
+  </g>
+
+  <!-- ==================== SECTION 1: INTRODUCTION (y=0..360) ==================== -->
+  <text x="48" y="54" font-size="30" letter-spacing="-0.6">
+    <tspan class="sans" font-weight="700" fill="#fafafa">A brief </tspan>
+    <tspan class="serif-italic" font-weight="700" font-size="32" fill="#00bb7f">introduction.</tspan>
+  </text>
+  <g clip-path="url(#badgeClip)">
+    <rect x="656" y="32" width="176" height="24" rx="12" fill="#06241a"/>
+    <rect class="badge-shim" x="0" y="32" width="60" height="24" fill="url(#pillSweep)" transform="skewX(-18)"/>
+  </g>
+  <rect x="656" y="32" width="176" height="24" rx="12" fill="none" stroke="#00bb7f" stroke-opacity="0.52" stroke-width="1"/>
+  <text x="744" y="48" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" letter-spacing="0.9" fill="#00dc82">PYTHON &amp; DJANGO</text>
+
+  <line x1="48" y1="70" x2="832" y2="70" stroke="#262626" stroke-width="1"/>
+
+  <!-- Portrait + Bio Row (y=82..192) -->
+  <g>
+    <!-- Soft pulsing emerald halo & rotating dashed orbit ring -->
+    <circle class="avatar-pulse" cx="105" cy="138" r="56" fill="url(#avatarHalo)"/>
+    <circle class="orbit-ring" cx="105" cy="138" r="54" fill="none" stroke="#00bb7f" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="8 6"/>
+
+    <!-- Embedded portrait clipped to circle -->
+    <image x="58" y="91" width="94" height="94" href="data:image/jpeg;base64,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" preserveAspectRatio="xMidYMin slice" clip-path="url(#avatarClip)"/>
+
+    <!-- Crisp emerald ring border -->
+    <circle cx="105" cy="138" r="47" fill="none" stroke="#00dc82" stroke-width="1.8"/>
+
+    <!-- Live online indicator dot -->
+    <circle class="sig-dot" cx="140" cy="171" r="5.5" fill="#00dc82" stroke="#09090b" stroke-width="2.5"/>
+  </g>
+
+  <!-- Right-side Name, Email & Bio -->
+  <g>
+    <text x="184" y="110">
+      <tspan class="sans" font-size="15.5" font-weight="700" fill="#fafafa">MD. Tanvir Rahaman Fuad</tspan>
+      <tspan class="mono" font-size="12" fill="#525252">  &#8226;  </tspan>
+      <tspan class="mono" font-size="11" fill="#00dc82">tntanvir2382018@gmail.com</tspan>
+    </text>
+
+    <text x="184" y="136" class="mono" font-size="11.6" fill="#a1a1a1">
+      Junior Django backend developer with hands-on experience in <tspan fill="#fafafa" font-weight="600">Django REST Framework</tspan>,
+    </text>
+    <text x="184" y="156" class="mono" font-size="11.6" fill="#a1a1a1">
+      <tspan fill="#fafafa" font-weight="600">PostgreSQL</tspan>, and <tspan fill="#fafafa" font-weight="600">Docker</tspan>. Passionate about building scalable APIs and clean
+    </text>
+    <text x="184" y="176" class="mono" font-size="11.6" fill="#a1a1a1">
+      backend systems while continuously sharpening problem-solving skills.
+    </text>
+  </g>
+
+  <!-- 2x2 Upgraded Highlight Cards with Gliding Top Bars & Pulsing Icon Boxes -->
+  <g transform="translate(48, 208)">
+    <rect width="382" height="62" rx="9" fill="#111114" stroke="#262626" stroke-width="1"/>
+    <line class="card-bar-1" x1="16" y1="0" x2="96" y2="0" stroke="#00dc82" stroke-width="2.2"/>
+    <rect class="icon-glow-1" x="14" y="14" width="34" height="34" rx="8" fill="#06241a" stroke="#00bb7f" stroke-width="1"/>
+    <path d="M25 26 L20 31 L25 36 M37 26 L42 31 L37 36 M33 24 L29 38" fill="none" stroke="#00dc82" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="27" class="sans" font-size="13.5" font-weight="700" fill="#fafafa">Full Stack Experience</text>
+    <text x="60" y="45" class="mono" font-size="10.4" fill="#a1a1a1">Secure apps with React, Django, DRF &amp; MySQL</text>
+  </g>
+
+  <g transform="translate(450, 208)">
+    <rect width="382" height="62" rx="9" fill="#111114" stroke="#262626" stroke-width="1"/>
+    <line class="card-bar-2" x1="16" y1="0" x2="96" y2="0" stroke="#00dc82" stroke-width="2.2"/>
+    <rect class="icon-glow-2" x="14" y="14" width="34" height="34" rx="8" fill="#06241a" stroke="#00bb7f" stroke-width="1"/>
+    <path d="M20 29 L31 24 L42 29 L31 34 Z M24 32 V37 C24 37 27 40 31 40 C35 40 38 37 38 37 V32" fill="none" stroke="#00dc82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="27" class="sans" font-size="13.5" font-weight="700" fill="#fafafa">Educational Background</text>
+    <text x="60" y="45" class="mono" font-size="10.4" fill="#a1a1a1">Pursuing B.Sc. in Computer Science &amp; Engg.</text>
+  </g>
+
+  <g transform="translate(48, 280)">
+    <rect width="382" height="62" rx="9" fill="#111114" stroke="#262626" stroke-width="1"/>
+    <line class="card-bar-3" x1="16" y1="0" x2="96" y2="0" stroke="#00dc82" stroke-width="2.2"/>
+    <rect class="icon-glow-3" x="14" y="14" width="34" height="34" rx="8" fill="#06241a" stroke="#00bb7f" stroke-width="1"/>
+    <path d="M31 22 L40 27 L31 32 L22 27 Z M22 32 L31 37 L40 32" fill="none" stroke="#00dc82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="27" class="sans" font-size="13.5" font-weight="700" fill="#fafafa">Modern Front-End Skills</text>
+    <text x="60" y="45" class="mono" font-size="10.4" fill="#a1a1a1">React, Tailwind CSS, Docker &amp; Next.js</text>
+  </g>
+
+  <g transform="translate(450, 280)">
+    <rect width="382" height="62" rx="9" fill="#111114" stroke="#262626" stroke-width="1"/>
+    <line class="card-bar-4" x1="16" y1="0" x2="96" y2="0" stroke="#00dc82" stroke-width="2.2"/>
+    <rect class="icon-glow-4" x="14" y="14" width="34" height="34" rx="8" fill="#06241a" stroke="#00bb7f" stroke-width="1"/>
+    <path d="M31 22 L33.5 27.5 L39 30 L33.5 32.5 L31 38 L28.5 32.5 L23 30 L28.5 27.5 Z" fill="none" stroke="#00dc82" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="60" y="27" class="sans" font-size="13.5" font-weight="700" fill="#fafafa">Continuous Learner</text>
+    <text x="60" y="45" class="mono" font-size="10.4" fill="#a1a1a1">Mastering PostgreSQL, Prisma, GraphQL</text>
+  </g>
+
+  <!-- ==================== SECTION 2: TECH STACK (y=360..584) ==================== -->
+  <text x="440" y="404" text-anchor="middle" font-size="30" letter-spacing="-0.6">
+    <tspan class="sans" font-weight="700" fill="#fafafa">Tech </tspan>
+    <tspan class="serif-italic" font-weight="700" font-size="32" fill="#00bb7f">Stack.</tspan>
+  </text>
+  <text x="440" y="424" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.4" fill="#737373">BACKEND &#8226; DATABASES &#8226; FRONTEND &#8226; DEVOPS</text>
+
+  <g clip-path="url(#marqueeClip)">
+    <g transform="translate(0, 452)">
+      <g class="row-left">
+        <use href="#row1" x="0" y="0"/>
+        <use href="#row1" x="1252" y="0"/>
+      </g>
+    </g>
+
+    <g transform="translate(0, 504)">
+      <g class="row-right">
+        <use href="#row2" x="0" y="0"/>
+        <use href="#row2" x="1406" y="0"/>
+      </g>
+    </g>
+
+    <rect x="21" y="432" width="90" height="130" fill="url(#fadeLeft)"/>
+    <rect x="769" y="432" width="90" height="130" fill="url(#fadeRight)"/>
+  </g>
+
+  <!-- ==================== SECTION 3: EXPERIENCE TIMELINE (y=584..944) ==================== -->
+  <text x="48" y="634" font-size="30" letter-spacing="-0.6">
+    <tspan class="sans" font-weight="700" fill="#fafafa">Where I&#39;ve </tspan>
+    <tspan class="serif-italic" font-weight="700" font-size="32" fill="#00bb7f">Worked.</tspan>
+  </text>
+  <text x="832" y="630" text-anchor="end" class="mono" font-size="10.2" letter-spacing="1.2" fill="#737373">EXPERIENCE TIMELINE</text>
+  <line x1="48" y1="650" x2="832" y2="650" stroke="#262626" stroke-width="1"/>
+
+  <!-- Timeline rail + animated traveling signal pulse -->
+  <line x1="56" y1="704" x2="56" y2="884" stroke="#262626" stroke-width="1.5"/>
+  <circle class="tl-pulse" cx="56" cy="0" r="3" fill="#00dc82"/>
+
+  <!-- Double concentric beacon on current role -->
+  <circle class="ping-1" cx="56" cy="704" r="6" fill="#00dc82"/>
+  <circle class="ping-2" cx="56" cy="704" r="6" fill="#00bb7f"/>
+  <circle cx="56" cy="704" r="6" fill="#00dc82" stroke="#09090b" stroke-width="2"/>
+
+  <!-- Role 1: IT Bangla Ltd -->
+  <g clip-path="url(#exp1Clip)">
+    <rect x="82" y="672" width="752" height="112" rx="8" fill="#111114"/>
+    <rect class="exp-beam" x="0" y="672" width="210" height="2.4" fill="url(#beam)"/>
+  </g>
+  <g transform="translate(82, 672)">
+    <rect width="752" height="112" rx="8" fill="none" stroke="#262626" stroke-width="1"/>
+    <rect x="0" y="0" width="3" height="112" rx="1.5" fill="#00bb7f"/>
+
+    <text x="22" y="30" class="sans" font-size="16" font-weight="700" fill="#fafafa">Junior Python Developer <tspan fill="#737373">@</tspan> <tspan fill="#00dc82">IT Bangla Ltd</tspan></text>
+
+    <rect x="556" y="13" width="174" height="24" rx="12" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.52" stroke-width="1"/>
+    <circle class="sig-dot" cx="572" cy="25" r="3" fill="#00dc82"/>
+    <text x="650" y="29" text-anchor="middle" class="mono" font-size="10.2" font-weight="600" fill="#00dc82">May 2026 - Present</text>
+
+    <text x="22" y="53" class="mono" font-size="11" fill="#a1a1a1"><tspan fill="#00bb7f">&#9656;</tspan> Developed &amp; maintained RESTful APIs using Django, DRF &amp; FastAPI (Remote).</text>
+    <text x="22" y="71" class="mono" font-size="11" fill="#a1a1a1"><tspan fill="#00bb7f">&#9656;</tspan> Integrated Stripe, WebSocket &amp; Celery for real-time and async workflows.</text>
+
+    <g transform="translate(22, 82)" class="mono" font-size="9.8" fill="#d4d4d4">
+      <rect x="0" y="0" width="54" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="27" y="13.5" text-anchor="middle">Django</text>
+      <rect x="62" y="0" width="40" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="82" y="13.5" text-anchor="middle">DRF</text>
+      <rect x="110" y="0" width="60" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="140" y="13.5" text-anchor="middle">FastAPI</text>
+      <rect x="178" y="0" width="54" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="205" y="13.5" text-anchor="middle">Stripe</text>
+      <rect x="240" y="0" width="76" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="278" y="13.5" text-anchor="middle">WebSocket</text>
+      <rect x="324" y="0" width="54" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="351" y="13.5" text-anchor="middle">Celery</text>
+    </g>
+  </g>
+
+  <!-- Role 2: Join Venture Ai -->
+  <circle cx="56" cy="832" r="6" fill="#171717" stroke="#00bb7f" stroke-width="2"/>
+
+  <g transform="translate(82, 798)">
+    <rect width="752" height="124" rx="8" fill="#111114" stroke="#262626" stroke-width="1"/>
+
+    <text x="22" y="30" class="sans" font-size="16" font-weight="700" fill="#fafafa">Backend Developer <tspan fill="#737373">@</tspan> <tspan fill="#00bb7f">Join Venture Ai</tspan></text>
+
+    <rect x="564" y="13" width="166" height="24" rx="12" fill="#18181d" stroke="#303038" stroke-width="1"/>
+    <text x="647" y="29" text-anchor="middle" class="mono" font-size="10.2" fill="#a1a1a1">Sep 2025 - Feb 2026</text>
+
+    <text x="22" y="52" class="mono" font-size="11" fill="#a1a1a1"><tspan fill="#00bb7f">&#9656;</tspan> Built RESTful APIs with Django &amp; DRF, Stripe, WebSocket &amp; Celery (Onsite).</text>
+    <text x="22" y="70" class="mono" font-size="11" fill="#a1a1a1"><tspan fill="#00bb7f">&#9656;</tspan> Implemented OAuth2, JWT &amp; Django Allauth authentication &amp; access control.</text>
+    <text x="22" y="88" class="mono" font-size="11" fill="#a1a1a1"><tspan fill="#00bb7f">&#9656;</tspan> Optimized via Redis caching &amp; deployed with Nginx, Gunicorn &amp; Docker on Linux.</text>
+
+    <g transform="translate(22, 97)" class="mono" font-size="9.8" fill="#d4d4d4">
+      <rect x="0" y="0" width="54" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="27" y="13.5" text-anchor="middle">Django</text>
+      <rect x="62" y="0" width="40" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="82" y="13.5" text-anchor="middle">DRF</text>
+      <rect x="110" y="0" width="58" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="139" y="13.5" text-anchor="middle">OAuth2</text>
+      <rect x="176" y="0" width="42" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="197" y="13.5" text-anchor="middle">JWT</text>
+      <rect x="226" y="0" width="50" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="251" y="13.5" text-anchor="middle">Redis</text>
+      <rect x="284" y="0" width="56" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="312" y="13.5" text-anchor="middle">Docker</text>
+      <rect x="348" y="0" width="50" height="20" rx="10" fill="#18181d" stroke="#303038" stroke-width="1"/><text x="373" y="13.5" text-anchor="middle">Nginx</text>
+    </g>
+  </g>
+
+  <!-- ==================== SECTION 4: CERTIFICATIONS (y=944..1124) ==================== -->
+  <text x="48" y="990" font-size="26" letter-spacing="-0.5">
+    <tspan class="sans" font-weight="700" fill="#fafafa">Honors &amp; </tspan>
+    <tspan class="serif-italic" font-weight="700" font-size="28" fill="#00bb7f">Certifications.</tspan>
+  </text>
+  <text x="832" y="987" text-anchor="end" class="mono" font-size="10" letter-spacing="1.2" fill="#737373">COMPETITIVE &amp; TECHNICAL</text>
+
+  <g transform="translate(48, 1008)">
+    <rect width="248" height="90" rx="9" fill="#111114" stroke="#262626" stroke-width="1"/>
+    <line class="cert-bar-1" x1="16" y1="0" x2="96" y2="0" stroke="#00dc82" stroke-width="2.2"/>
+    <circle cx="24" cy="26" r="10" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.5" stroke-width="1"/>
+    <path class="star-glow-1" d="M24 21 L25.5 24.5 L29 25 L26.5 27.3 L27.2 30.8 L24 29 L20.8 30.8 L21.5 27.3 L19 25 L22.5 24.5 Z" fill="#00dc82"/>
+    <rect x="184" y="15" width="48" height="20" rx="10" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="208" y="29" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#00dc82">2024</text>
+    <text x="16" y="52" class="sans" font-size="14" font-weight="700" fill="#fafafa">ICPC Dhaka 2024</text>
+    <text x="16" y="70" class="mono" font-size="10" fill="#a1a1a1">Regional Contest &#183; DSA &amp; Algo</text>
+  </g>
+
+  <g transform="translate(316, 1008)">
+    <rect width="248" height="90" rx="9" fill="#111114" stroke="#262626" stroke-width="1"/>
+    <line class="cert-bar-2" x1="16" y1="0" x2="96" y2="0" stroke="#00dc82" stroke-width="2.2"/>
+    <circle cx="24" cy="26" r="10" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.5" stroke-width="1"/>
+    <path class="star-glow-2" d="M24 21 L25.5 24.5 L29 25 L26.5 27.3 L27.2 30.8 L24 29 L20.8 30.8 L21.5 27.3 L19 25 L22.5 24.5 Z" fill="#00dc82"/>
+    <rect x="184" y="15" width="48" height="20" rx="10" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="208" y="29" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#00dc82">2025</text>
+    <text x="16" y="52" class="sans" font-size="14" font-weight="700" fill="#fafafa">Phitron Batch-4</text>
+    <text x="16" y="70" class="mono" font-size="10" fill="#a1a1a1">DSA, OOP, MySQL &amp; Django track</text>
+  </g>
+
+  <g transform="translate(584, 1008)">
+    <rect width="248" height="90" rx="9" fill="#111114" stroke="#262626" stroke-width="1"/>
+    <line class="cert-bar-3" x1="16" y1="0" x2="96" y2="0" stroke="#00dc82" stroke-width="2.2"/>
+    <circle cx="24" cy="26" r="10" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.5" stroke-width="1"/>
+    <path class="star-glow-3" d="M24 21 L25.5 24.5 L29 25 L26.5 27.3 L27.2 30.8 L24 29 L20.8 30.8 L21.5 27.3 L19 25 L22.5 24.5 Z" fill="#00dc82"/>
+    <rect x="184" y="15" width="48" height="20" rx="10" fill="#06241a" stroke="#00bb7f" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="208" y="29" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#00dc82">2025</text>
+    <text x="16" y="52" class="sans" font-size="14" font-weight="700" fill="#fafafa">Skill Competition</text>
+    <text x="16" y="70" class="mono" font-size="10" fill="#a1a1a1">Institute-Level Skills Contest</text>
+  </g>
+
+  <!-- ==================== SECTION 5: GITHUB ANALYTICS HEADER (y=1124..1186) ==================== -->
+  <text x="48" y="1164" font-size="28" letter-spacing="-0.5">
+    <tspan class="sans" font-weight="700" fill="#fafafa">GitHub </tspan>
+    <tspan class="serif-italic" font-weight="700" font-size="30" fill="#00bb7f">Analytics.</tspan>
+  </text>
+  <text x="832" y="1161" text-anchor="end" class="mono" font-size="10.2" letter-spacing="1.2" fill="#737373">LIVE STREAK &amp; CONTRIBUTIONS</text>
+  <line x1="48" y1="1180" x2="832" y2="1180" stroke="#262626" stroke-width="1"/>
+  <g clip-path="url(#divClip5)"><rect class="div-sweep-5" x="0" y="1179" width="180" height="2" fill="url(#beam)"/></g>
+</svg>

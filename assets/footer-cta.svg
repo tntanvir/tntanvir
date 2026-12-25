@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 112" width="880" height="112" role="img" aria-label="Ready to build something amazing?">
+  <defs>
+    <pattern id="footGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#18181b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="footGlow" cx="50%" cy="62%" r="54%">
+      <stop offset="0%" stop-color="#00bb7f" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#00bb7f" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="emeraldShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00bb7f">
+        <animate attributeName="stop-color" values="#00bb7f;#6ee7b7;#00dc82;#00bb7f" dur="3.6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6ee7b7">
+        <animate attributeName="stop-color" values="#6ee7b7;#00dc82;#00bb7f;#6ee7b7" dur="3.6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00bb7f">
+        <animate attributeName="stop-color" values="#00bb7f;#00dc82;#6ee7b7;#00bb7f" dur="3.6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00bb7f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00dc82" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00bb7f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00dc82" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00dc82" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00bb7f" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="20" y="0" width="840" height="112"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+      .serif-italic { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+      .pulse {
+        animation: pf 4.4s ease-in-out infinite;
+        transform-origin: 440px 68px;
+      }
+      @keyframes pf {
+        0%, 100% { opacity: 0.7; transform: scale(0.95); }
+        50% { opacity: 1; transform: scale(1.1); }
+      }
+      .sweep { animation: sw 3.8s ease-in-out infinite; }
+      @keyframes sw {
+        0% { transform: translateX(-240px); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(880px); opacity: 0; }
+      }
+      .rail-l { animation: rf 3.2s linear infinite; }
+      .rail-r { animation: rf 3.2s linear 1.6s infinite; }
+      @keyframes rf {
+        0% { transform: translateY(-50px); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateY(120px); opacity: 0; }
+      }
+      .sp-1 { animation: spk 4.2s ease-in-out 0s infinite; }
+      .sp-2 { animation: spk 5.0s ease-in-out 1.1s infinite; }
+      .sp-3 { animation: spk 4.6s ease-in-out 2.2s infinite; }
+      @keyframes spk {
+        0%, 100% { transform: translateY(0px); opacity: 0.25; }
+        50% { transform: translateY(-7px); opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <!-- Full-bleed dark canvas -->
+  <rect width="880" height="112" fill="#09090b"/>
+
+  <g clip-path="url(#footClip)">
+    <rect x="20" y="0" width="840" height="112" fill="url(#footGrid)" opacity="0.7"/>
+    <ellipse class="pulse" cx="440" cy="68" rx="350" ry="74" fill="url(#footGlow)"/>
+    <rect class="sweep" x="0" y="1" width="230" height="2.8" fill="url(#beam)"/>
+
+    <!-- Floating emerald sparks in margins -->
+    <circle class="sp-1" cx="76" cy="40" r="2.2" fill="#00dc82"/>
+    <circle class="sp-2" cx="122" cy="76" r="1.7" fill="#00bb7f"/>
+    <circle class="sp-3" cx="98" cy="92" r="1.5" fill="#6ee7b7"/>
+    <circle class="sp-2" cx="804" cy="38" r="2.2" fill="#00dc82"/>
+    <circle class="sp-3" cx="758" cy="74" r="1.7" fill="#00bb7f"/>
+    <circle class="sp-1" cx="786" cy="92" r="1.5" fill="#6ee7b7"/>
+  </g>
+
+  <!-- Continuous vertical rails (x=20 & x=860) & top divider -->
+  <g stroke="#262626" stroke-width="1">
+    <line x1="0" y1="1" x2="880" y2="1"/>
+    <line x1="20" y1="0" x2="20" y2="112"/>
+    <line x1="860" y1="0" x2="860" y2="112"/>
+  </g>
+
+  <!-- Animated vertical rail pulses -->
+  <g clip-path="url(#footClip)">
+    <rect class="rail-l" x="19" y="0" width="2" height="44" fill="url(#vBeam)"/>
+    <rect class="rail-r" x="859" y="0" width="2" height="44" fill="url(#vBeam)"/>
+  </g>
+
+  <!-- Crosshairs (±6px arms, zero clipping) -->
+  <g stroke="#525252" stroke-width="1.3">
+    <path d="M14 1 H26 M20 1 V7"/>
+    <path d="M854 1 H866 M860 1 V7"/>
+  </g>
+
+  <text x="440" y="56" text-anchor="middle" font-size="30" letter-spacing="-0.6">
+    <tspan class="sans" font-weight="700" fill="#fafafa">Ready to build something </tspan>
+    <tspan class="serif-italic" font-weight="700" font-size="32" fill="url(#emeraldShimmer)">amazing?</tspan>
+  </text>
+
+  <text x="440" y="88" text-anchor="middle" class="mono" font-size="11.5" fill="#a1a1a1">
+    Available for remote or onsite backend roles &#8212; let&#39;s build scalable products together.
+  </text>
+</svg>
